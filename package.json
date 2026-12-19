@@ -1,0 +1,17 @@
+{
+  "name": "andijan-nexus-render-v7",
+  "version": "7.0.0",
+  "description": "ANDIJAN NEXUS v7: Render root-fix (server.js + src/server.js) + Uzbek UI + 14 sections + FC ID + Admin 2233",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

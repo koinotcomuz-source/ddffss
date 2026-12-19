@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: andijan-nexus
+    runtime: node
+    plan: free
+    rootDir: .
+    buildCommand: npm ci --omit=dev || npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PIN
+        value: "2233"
